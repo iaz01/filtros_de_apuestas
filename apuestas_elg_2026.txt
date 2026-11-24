@@ -84,3 +84,5 @@
 ||mdtradio.com^
 ||mdradio.com.ar^
 ||radiosonline.cl^
+||emol.com^
+||lun.com^
