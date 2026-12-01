@@ -82,6 +82,7 @@
 ||viki.com^
 ||universalplus.com^
 ||mdtradio.com^
+||potrerofutbol.ar^
 ||mdradio.com.ar^
 ||radiosonline.cl^
 ||emol.com^
