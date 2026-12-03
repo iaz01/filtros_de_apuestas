@@ -1,1 +1,10 @@
-
+!
+! Title: Lista de paginas de apuestas Blocklist
+! Description: Bloquea sitios web de apuestas.
+! Version: 1
+! Homepage: https://github.com/iaz01/web_juegos_bloqueados
+! Last modified: 2026-06-09
+!
+! Compiled by ignacio
+!
+||poki.com^
